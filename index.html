@@ -115,9 +115,9 @@
         /* 圆圈基础样式 */
         .circle-mark {
             position: absolute;
-            width: 8%;               /* 相对于图片宽度的百分比，控制圆圈大小 */
+            width: 5%;               /* 相对于图片宽度的百分比，控制圆圈大小 */
             height: 0;
-            padding-bottom: 8%;      /* 与 width 相同，形成正圆 */
+            padding-bottom: 5%;      /* 与 width 相同，形成正圆 */
             border-radius: 50%;
             border: 3px solid #ff7b2c;
             background: rgba(255, 255, 255, 0.65);
@@ -130,19 +130,19 @@
         /* 左上角圆圈 */
         .circle-tl {
             top: 37%;                 /* 距离顶部 5% */
-            left: 27%;                /* 距离左侧 5% */
+            left: 28%;                /* 距离左侧 5% */
         }
 
         /* 左下角圆圈 */
         .circle-bl {
             top: 38%;              /* 距离底部 5% */
-            left: 57%;              /* 清除可能继承的 top */
+            left: 58%;              /* 清除可能继承的 top */
         }
 
         /* 右上角圆圈 */
         .circle-tr {
             top: 54%;                 /* 距离顶部 5% */
-            left: 22%;               /* 距离右侧 5% */
+            left: 23%;               /* 距离右侧 5% */
         }
 
         /* 标题与输入区 */
@@ -352,7 +352,7 @@
                 <button id="unlockBtn" class="btn-submit">✨ 验证密钥</button>
             </div>
             <div style="font-size: 12px; color: #94a3b8; margin-top: 16px; text-align: center;">
-                ※ 正确密钥：11111111 / 22222222 / 33333333
+                🔐 请输入正确的8位数字密钥，解锁对应的打卡地点图集
             </div>
         </div>
         <div style="height: 12px;"></div>
@@ -573,7 +573,7 @@
         // 验证是否为三个密钥之一
         const validKeys = GROUPS.map(g => g.key);
         if (!validKeys.includes(inputKey)) {
-            showMessage('❌ 密钥错误，没有任何变化', true);
+            showMessage('❌ 密钥错误', true);
             // 清空输入框(可选但不强求)
             inputEl.value = '';
             return;
@@ -583,7 +583,7 @@
         const result = unlockGroupByKey(inputKey);
         if (!result.success) {
             if (result.reason === 'already') {
-                showMessage(`⏳ 密钥 ${inputKey} 已经解锁过了，不会重复添加图片`, false);
+                showMessage(`⏳ 密钥 ${inputKey} 已经解锁过了`, false);
                 inputEl.value = '';
                 // 即便已解锁，但也要确保如果当前在打卡页面刷新渲染
                 if (currentPage === 'checkin') renderGallery();
