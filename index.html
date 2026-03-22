@@ -3,11 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
-<<<<<<< HEAD
-    <title>秘境探索 · 双页打卡工具</title>
-=======
     <title>北理工睿信×人大信息</title>
->>>>>>> 0ed64d0 (third)
     <style>
         * {
             margin: 0;
@@ -116,43 +112,18 @@
             transition: transform 0.2s;
         }
 
-<<<<<<< HEAD
-        /* 三个圆圈定位 */
-        .circle-mark {
-            position: absolute;
-            width: 48px;
-            height: 48px;
-=======
         /* 圆圈基础样式 */
         .circle-mark {
             position: absolute;
             width: 8%;               /* 相对于图片宽度的百分比，控制圆圈大小 */
             height: 0;
             padding-bottom: 8%;      /* 与 width 相同，形成正圆 */
->>>>>>> 0ed64d0 (third)
             border-radius: 50%;
             border: 3px solid #ff7b2c;
             background: rgba(255, 255, 255, 0.65);
             box-shadow: 0 0 0 2px rgba(255, 123, 44, 0.3);
             pointer-events: none;
             backdrop-filter: blur(2px);
-<<<<<<< HEAD
-        }
-
-        .circle-tl {
-            top: 16px;
-            left: 16px;
-        }
-
-        .circle-bl {
-            bottom: 16px;
-            left: 16px;
-        }
-
-        .circle-tr {
-            top: 16px;
-            right: 16px;
-=======
             box-sizing: border-box;
         }
 
@@ -172,7 +143,6 @@
         .circle-tr {
             top: 54%;                 /* 距离顶部 5% */
             left: 22%;               /* 距离右侧 5% */
->>>>>>> 0ed64d0 (third)
         }
 
         /* 标题与输入区 */
@@ -365,20 +335,12 @@
     <div id="npcPage" class="page active-page">
         <div class="card">
             <div class="section-title">🗺️ NPC地点</div>
-<<<<<<< HEAD
-            <div class="label-npc">✦ 神秘影像 · 三个标记的线索</div>
-=======
             <div class="label-npc">✦ 三个NPC的线索</div>
->>>>>>> 0ed64d0 (third)
             
             <!-- 图片区域 + 三个圈 -->
             <div class="image-wrapper">
                 <img class="npc-img" src="images\demo.png" alt="NPC场景原画" 
-<<<<<<< HEAD
-                     onerror="this.src='https://picsum.photos/id/20/800/500'">
-=======
                      onerror="this.src='images\demo.png'">
->>>>>>> 0ed64d0 (third)
                 <div class="circle-mark circle-tl"></div>
                 <div class="circle-mark circle-bl"></div>
                 <div class="circle-mark circle-tr"></div>
@@ -402,11 +364,7 @@
             <div class="section-title">📸 打卡图集</div>
             <div class="label-npc">✨ 每一次正确密钥，解锁对应篇章 ✨</div>
             <div id="galleryContainer">
-<<<<<<< HEAD
-                <div class="empty-gallery">🔮 暂无图集<br>请返回「NPC地点」输入正确密钥，逐一解锁精美影像</div>
-=======
                 <div class="empty-gallery">🔮 暂无图集<br>请返回「NPC地点」输入正确密钥，逐一解锁打卡地点</div>
->>>>>>> 0ed64d0 (third)
             </div>
         </div>
     </div>
@@ -437,47 +395,30 @@
     // 三组图片 (三张 + 三张 + 两张) 对应密钥 11111111, 22222222, 33333333
     const GROUPS = [
         {   // 索引0: 密钥 11111111
-            key: "11111111",
+            key: "HelloWorld@2026",
             images: [
-<<<<<<< HEAD
-                { url: "https://picsum.photos/id/101/400/300", name: "晨雾森林" },
-                { url: "https://picsum.photos/id/15/400/300", name: "古老遗迹" },
-                { url: "https://picsum.photos/id/29/400/300", name: "星光小径" }
-=======
                 { url: "images/北1.jpg", name: "北湖桥" },
                 { url: "images/北2.jpg", name: "北湖入口" },
                 { url: "images/北3.jpg", name: "徐特立图书馆" }
->>>>>>> 0ed64d0 (third)
             ],
             unlocked: false   // 是否已解锁
         },
         {   // 索引1: 密钥 22222222
-            key: "22222222",
+            key: "BITRUC0328",
             images: [
-<<<<<<< HEAD
-                { url: "https://picsum.photos/id/22/400/300", name: "秘银泉水" },
-                { url: "https://picsum.photos/id/39/400/300", name: "风铃回廊" },
-                { url: "https://picsum.photos/id/58/400/300", name: "巨人之椅" }
-=======
                 { url: "images/东1.jpg", name: "文萃报告厅" },
                 { url: "images/东2.jpg", name: "国防文化广场" },
                 { url: "images/东3.jpg", name: "文体中心" },
                 { url: "images/东4.jpg", name: "文博中心" }
->>>>>>> 0ed64d0 (third)
             ],
             unlocked: false
         },
         {   // 索引2: 密钥 33333333
-            key: "33333333",
+            key: "ToInfinityAndBeyond",
             images: [
-<<<<<<< HEAD
-                { url: "https://picsum.photos/id/96/400/300", name: "琥珀之崖" },
-                { url: "https://picsum.photos/id/119/400/300", name: "幻光瀑布" }
-=======
                 { url: "images/南1.jpg", name: "操场" },
                 { url: "images/南2.jpg", name: "理科教学楼" },
                 { url: "images/南3.jpg", name: "北理桥" }
->>>>>>> 0ed64d0 (third)
             ],
             unlocked: false
         }
@@ -504,11 +445,7 @@
         
         // 空状态
         if (allImages.length === 0) {
-<<<<<<< HEAD
-            galleryContainer.innerHTML = `<div class="empty-gallery">🗺️ 暂无图集<br>请前往「NPC地点」输入正确密钥，解锁三组神秘影像</div>`;
-=======
             galleryContainer.innerHTML = `<div class="empty-gallery">🗺️ 暂无图集<br>请前往「NPC地点」输入正确密钥，解锁三组打卡地点</div>`;
->>>>>>> 0ed64d0 (third)
             return;
         }
         
